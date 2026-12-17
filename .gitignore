@@ -4,3 +4,20 @@ dist
 *.local
 node_modules
 dist
+
+# --- governance (ADM-PS-OrgManagement-strict sync) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pfx
+*.p12
+*.pem
+*.key
+issue-body.md
+pr-body.md
+backup/
+input/
+output/
+export/
